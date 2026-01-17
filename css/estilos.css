@@ -1,0 +1,97 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #0a1a3a, #000);
+    color: white;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.logo {
+    font-size: 2.4rem; /* MÁS GRANDE */
+    font-weight: bold;
+    text-align: center;
+    color: #7df9ff;
+
+    text-shadow:
+        0 0 5px #7df9ff,
+        0 0 10px #7df9ff,
+        0 0 20px #00e5ff,
+        0 0 40px #00bcd4,
+        0 0 60px #00bcd4;
+}
+
+.subtitulo {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* CATÁLOGO */
+.catalogo {
+    padding: 15px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+}
+
+/* PRODUCTO */
+.producto {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* IMÁGENES */
+.producto img {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* TEXTO NEÓN */
+.neon-text {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: #7df9ff;
+    text-shadow:
+        0 0 5px #7df9ff,
+        0 0 10px #7df9ff,
+        0 0 20px #00e5ff,
+        0 0 40px #00bcd4;
+}
+
+/* DESCRIPCIÓN */
+.producto p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    opacity: 0.85;
+}
+
+/* BOTÓN */
+.btn-comprar {
+    display: inline-block;
+    width: 80%;
+    padding: 12px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #00e5ff, #00bcd4);
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1rem;
+}
